@@ -1,0 +1,5 @@
+@"
+Question,Answer
+What is the Kisan Call Centre number?,You can reach KCC at 1800-180-1551.
+How do I register a complaint?,Call the number or email support@example.com.
+"@ | Set-Content .\data\clean_kcc.csv -Encoding UTF8
